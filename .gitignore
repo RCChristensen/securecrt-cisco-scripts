@@ -1,0 +1,8 @@
+# Script output and command files can hold device details
+*.log
+*_log.txt
+*.txt
+*.csv
+*.cfg
+__pycache__/
+.DS_Store
